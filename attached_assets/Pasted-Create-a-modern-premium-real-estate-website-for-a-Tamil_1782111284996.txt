@@ -1,0 +1,122 @@
+Create a modern premium real estate website for a Tamil Nadu based property company.
+
+Design Requirements:
+- Professional and trustworthy appearance
+- Slight premium feel, not luxury black-gold style
+- White background with Navy Blue (#0F172A) and Orange/Gold accents (#F59E0B)
+- Clean spacing and modern typography
+- Corporate real estate company style
+- Fully responsive (Mobile, Tablet, Desktop)
+
+Hero Section:
+- Large Tamil Nadu real estate banner image
+- Modern apartments, villas and plots
+- Heading:
+  "Your Trusted Property Partner in Tamil Nadu"
+- Subheading:
+  "Helping you buy, sell and invest in properties with confidence and transparency."
+- Call Now button
+- WhatsApp button
+- Property Enquiry Form
+
+Navigation Menu:
+- Home
+- About Us
+- Services
+- Areas We Serve
+- Investment Opportunities
+- Why Choose Us
+- Contact
+
+Sections:
+
+1. About Us
+- Company introduction
+- Mission
+- Vision
+- Professional layout
+
+2. Our Services
+- Property Buying
+- Property Selling
+- Rental Assistance
+- Property Investment
+- Documentation Support
+
+3. Areas We Serve
+- Chennai
+- Coimbatore
+- Madurai
+- Trichy
+- Salem
+- Erode
+- Karur
+- Namakkal
+- Tiruppur
+- Hosur
+
+Include Tamil Nadu map illustration.
+
+4. Investment Opportunities
+- Residential Plots
+- Villas
+- Apartments
+- Commercial Properties
+- Farmland Investments
+
+5. Why Choose Us
+- Verified Properties
+- Clear Documentation
+- Transparent Process
+- Expert Guidance
+- End-to-End Support
+
+6. Client Journey
+Step 1 – Consultation
+Step 2 – Property Selection
+Step 3 – Site Visit
+Step 4 – Documentation
+Step 5 – Registration
+
+7. FAQ Section
+
+8. Contact Section
+- Contact Form
+- Phone Number
+- WhatsApp Button
+- Google Map
+- Office Address
+
+Animations:
+- Smooth fade-in animation
+- Professional scroll animations
+- Card hover effect
+- Button hover animation
+- Smooth transitions
+- Image zoom effect on hover
+- Animated icons
+- Smooth scrolling
+
+Do NOT include:
+- Fake property listings
+- Fake testimonials
+- Fake client reviews
+- Fake statistics
+- Fake sold property numbers
+- Fake awards
+
+Design Inspiration:
+- Casagrand
+- Prestige Group
+- Brigade Group
+- Sobha
+
+Technical Requirements:
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap 5
+- Font Awesome
+- AOS Animation Library
+
+Generate a complete production-ready website with premium UI/UX, modern layout, clean code and professional real estate branding.
